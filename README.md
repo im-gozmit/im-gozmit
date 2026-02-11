@@ -25,6 +25,8 @@ Internet of Things | .cpp | I'm nobody.
 ![](https://nirzak-streak-stats.vercel.app/?user=im-gozmit&theme=onedark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=im-gozmit&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+![Profile views](https://counter.kuber.studio/im-gozmit/dog/count.svg)
+
 
 
 <!--### 🔝 Top Contributed Repo
